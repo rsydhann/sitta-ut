@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tracking Pengiriman</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header><h1>Tracking Pengiriman</h1></header>
+
+    <main class="tracking-container">
+        <section class="card">
+            <label>Nomor Delivery Order</label>
+            <input type="text" id="nomorDO" placeholder="Contoh: 2023001234">
+            <button id="btnCari">Cari</button>
+        </section>
+
+        <section id="hasilTracking" class="card">
+            <h2>Detail Pengiriman</h2>
+            <p>Nama Mahasiswa: <span id="namaMahasiswa">-</span></p>
+            <p>Status: <span id="statusPengiriman">-</span></p>
+            <p>Ekspedisi: <span id="ekspedisi">-</span></p>
+            <p>Tanggal Kirim: <span id="tanggalKirim">-</span></p>
+            <p>Jenis Paket: <span id="jenisPaket">-</span></p>
+            <p>Total Pembayaran: <span id="totalPembayaran">-</span></p>
+        </section>
+
+        <section id="areaRiwayat" class="card">
+            <h2>Riwayat Perjalanan</h2>
+            <div id="riwayat"></div>
+        </section>
+    </main>
+
+    <script src="js/data.js"></script>
+    <script src="js/tracking.js"></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard SITTA</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>SITTA UT</h1>
+        <p id="greeting"></p>
+    </header>
+
+    <main class="dashboard-container">
+
+<aside class="sidebar">
+    <div class="sidebar-label">Menu</div>
+    <nav>
+        <ul>
+            <li><a href="stok.html">Informasi Bahan Ajar</a></li>
+            <li><a href="tracking.html">Tracking Pengiriman</a></li>
+
+            <!-- DROPDOWN LAPORAN -->
+            <li class="has-dropdown">
+                <a href="#" onclick="toggleDropdown(event)">
+                    Laporan <span class="dropdown-arrow">▾</span>
+                </a>
+                <ul class="submenu">
+                    <li><a href="#">Monitoring Progress DO</a></li>
+                    <li><a href="#">Rekap Bahan Ajar</a></li>
+                </ul>
+            </li>
+
+            <li><a href="#">Histori Transaksi</a></li>
+        </ul>
+    </nav>
+</aside>
+
+        <section class="dashboard-content">
+
+    <div class="welcome-banner">
+        <h2>Dashboard Utama</h2>
+        <p>Sistem Informasi Tiras dan Transaksi Bahan Ajar</p>
+    </div>
+
+    <div class="stat-grid">
+        <div class="stat-card">
+            <div class="stat-label">Total Bahan Ajar</div>
+            <div class="stat-value" id="statTotalBA">-</div>
+            <span class="stat-badge">Aktif</span>
+        </div>
+        <div class="stat-card">
+            <div class="stat-label">Pengiriman Berjalan</div>
+            <div class="stat-value" id="statKirimBerjalan">-</div>
+            <span class="stat-badge">On Progress</span>
+        </div>
+    </div>
+
+    <div class="quick-title">Akses Cepat</div>
+    <div class="quick-grid">
+        <a href="tracking.html" class="quick-item">Tracking Pengiriman <span>→</span></a>
+        <a href="#" class="quick-item">Rekap Bahan Ajar <span>→</span></a>
+        <a href="#" class="quick-item">Monitoring DO <span>→</span></a>
+        <a href="#" class="quick-item">Histori Transaksi <span>→</span></a>
+    </div>
+
+</section>
+
+    </main>
+        <script src="js/data.js"></script>
+        <script src="js/dashboard.js"></script>
+    </body>
+</html>

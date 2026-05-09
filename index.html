@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - SITTA UT</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- HALAMAN LOGIN -->
+    <main class="login-container">
+        <section class="login-box">
+
+            <div style="display:inline-flex; align-items:center; gap:8px;
+                background:#f0eeff; padding:6px 12px; border-radius:8px; margin-bottom:16px;">
+                <span style="width:8px; height:8px; border-radius:50%;
+                    background:#3c0194; display:inline-block;"></span>
+                <span style="font-size:12px; font-weight:600;
+                    color:#3c0194; letter-spacing:0.04em;">SITTA UT</span>
+            </div>
+
+            <h1>SITTA Universitas Terbuka</h1>
+            <p>Silakan Login</p>
+
+            <form id="loginForm">
+
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" id="email" placeholder="contoh@email.com">
+                </div>
+
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" id="password" placeholder="••••••••">
+                </div>
+
+                <button type="submit">Login</button>
+
+            </form>
+
+            <div class="login-links">
+                <button type="button" onclick="bukaModal('modalLupaPassword')">
+                    Lupa Password
+                </button>
+                <button type="button" onclick="bukaModal('modalDaftar')">
+                    Daftar
+                </button>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- MODAL LUPA PASSWORD -->
+    <div id="modalLupaPassword" style="display:none;" class="modal-overlay">
+        <div class="modal-box">
+            <h3>Lupa Password</h3>
+            <p>Masukkan email terdaftar untuk reset password.</p>
+            <input type="email" id="emailReset" placeholder="Email terdaftar">
+            <button onclick="tutupModal('modalLupaPassword')">Kirim</button>
+            <button class="btn-tutup" onclick="tutupModal('modalLupaPassword')">Tutup</button>
+        </div>
+    </div>
+
+    <!-- MODAL DAFTAR -->
+    <div id="modalDaftar" style="display:none;" class="modal-overlay">
+        <div class="modal-box">
+            <h3>Daftar Akun</h3>
+            <input type="text" placeholder="Nama Lengkap">
+            <input type="email" placeholder="Email">
+            <input type="password" placeholder="Password">
+            <button onclick="tutupModal('modalDaftar')">Daftar</button>
+            <button class="btn-tutup" onclick="tutupModal('modalDaftar')">Tutup</button>
+        </div>
+    </div>
+
+    <!-- SCRIPT -->
+    <script src="js/data.js"></script>
+    <script src="js/login.js"></script>
+
+</body>
+</html>
